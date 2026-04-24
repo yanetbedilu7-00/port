@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Yanet Bedilu · Frontend Developer </title>
+  <title>Yanet Bedilu · Frontend Developer</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,10 +12,8 @@
   <div class="cursor-glow"></div>
   
   <div class="container">
+    <!-- ==================== NAVIGATION ==================== -->
     <nav class="navbar">
-      <div class="nav-logo">
-        <span class="logo-dot">✦</span>
-      </div>
       <ul class="nav-menu">
         <li><a href="#home" class="nav-link">Home</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
@@ -24,6 +22,7 @@
       </ul>
     </nav>
 
+    <!-- ==================== HERO SECTION ==================== -->
     <section class="hero" id="home">
       <div class="hero-badge">
         <span class="badge-pulse"></span>
@@ -36,7 +35,7 @@
         </h1>
       </div>
       <div class="hero-titles">
-        <span>frontend architect & security enthusiast</span>
+        <span>frontend architect</span>
       </div>
 
       <!-- TWO-COLUMN SIDE-BY-SIDE LAYOUT: DESCRIPTION + IMAGE -->
@@ -96,6 +95,7 @@
       </div>
     </section>
 
+    <!-- ==================== PROJECTS SECTION ==================== -->
     <section class="projects" id="projects">
       <div class="section-header">
         <span class="section-tag">featured work</span>
@@ -103,7 +103,7 @@
         <div class="section-line"></div>
       </div>
       <div class="projects-grid">
-        <!-- Project 1 -->
+        <!-- Project 1: IP Address Analyzer -->
         <div class="project-card dual-links-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -117,7 +117,7 @@
             </div>
           </div>
         </div>
-        <!-- Project 2 -->
+        <!-- Project 2: Scam-shield-AI -->
         <div class="project-card dual-links-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -131,7 +131,7 @@
             </div>
           </div>
         </div>
-        <!-- Project 3 -->
+        <!-- Project 3: CampusWorld -->
         <div class="project-card dual-links-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -145,7 +145,7 @@
             </div>
           </div>
         </div>
-        <!-- Project 4 -->
+        <!-- Project 4: nova-store -->
         <div class="project-card dual-links-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -159,7 +159,7 @@
             </div>
           </div>
         </div>
-        <!-- Project 5 -->
+        <!-- Project 5: DevSecOps Pipeline -->
         <div class="project-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -169,7 +169,7 @@
             <div class="card-stack">Docker • GitHub Actions • SAST</div>
           </div>
         </div>
-        <!-- Project 6 -->
+        <!-- Project 6: XSS Defender Lab -->
         <div class="project-card">
           <div class="card-bg"></div>
           <div class="card-content">
@@ -182,6 +182,7 @@
       </div>
     </section>
 
+    <!-- ==================== SKILLS SECTION ==================== -->
     <section class="skills" id="skills">
       <div class="section-header">
         <span class="section-tag">expertise</span>
@@ -209,7 +210,6 @@
           <div class="skill-list">
             <span>Node.js</span>
             <span>Git/GitHub</span>
-            <span>Docker</span>
           </div>
         </div>
         <div class="skill-card">
@@ -230,12 +230,13 @@
       </div>
     </section>
 
+    <!-- ==================== CONTACT SECTION WITH EMAIL FORM ==================== -->
     <section class="contact" id="contact">
       <div class="contact-container">
         <div class="contact-left">
           <span class="section-tag">get in touch</span>
           <h2>tell me what you want to have built</h2>
-          <p class="contact-quote">From secure dashboards to full-stack applications — share your vision and I'll bring it to life. Available for freelance, collaborations, and technical consulting.</p>
+          <p class="contact-quote">share your vision and I'll bring it to life. Available for freelance, collaborations, and technical consulting.</p>
           <div class="contact-details">
             <div class="contact-detail">
               <i class="fab fa-github"></i>
@@ -263,14 +264,36 @@
         <div class="contact-right">
           <div class="contact-card-highlight">
             <i class="fas fa-comment-dots"></i>
-            <h3>start a conversation</h3>
-            <p>Describe your project, timeline, and requirements. I'll respond within 24 hours with a tailored proposal.</p>
-            <a href="mailto:yanetbedilu7@gmail.com?subject=Project%20Inquiry%20from%20Portfolio" class="btn-primary btn-full">send inquiry <i class="fas fa-arrow-right"></i></a>
+            <h3>send a message</h3>
+            <p>Fill out the form below and I'll get back to you within 24 hours.</p>
+            
+            <!-- Email Form -->
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <input type="text" id="userName" placeholder="your name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" id="userEmail" placeholder="your email address" required>
+              </div>
+              <div class="form-group">
+                <textarea id="userMessage" rows="4" placeholder="describe your project or idea..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-full submit-btn">
+                send message <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+            
+            <!-- Notification Toast -->
+            <div id="notificationToast" class="notification-toast">
+              <i class="fas fa-check-circle"></i>
+              <span>Thank you! I will contact you soon.</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ==================== FOOTER ==================== -->
     <footer>
       <div class="footer-content">
         <div class="footer-brand">
@@ -290,14 +313,6 @@
     </footer>
   </div>
 
-  <script>
-    // cursor glow effect
-    const cursorGlow = document.querySelector('.cursor-glow');
-    if (cursorGlow) {
-      document.addEventListener('mousemove', (e) => {
-        cursorGlow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
-      });
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
